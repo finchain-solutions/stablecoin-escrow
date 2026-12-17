@@ -1,0 +1,4 @@
+{
+  "filter_paths": "node_modules|lib|test|script",
+  "detectors_to_exclude": "timestamp,reentrancy-benign"
+}
